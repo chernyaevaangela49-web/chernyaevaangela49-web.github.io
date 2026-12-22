@@ -1,0 +1,696 @@
+# Translation of Themes - Gigantic Preschool in Russian
+# This file is distributed under the same license as the Themes - Gigantic Preschool package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-03-19 16:12:24+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: ru\n"
+"Project-Id-Version: Themes - Gigantic Preschool\n"
+
+#. Description of the theme
+#: style.css
+#, gp-priority: high
+msgid "Gigantic Preschool is a vibrant, playful and professionally crafted WordPress theme designed specifically for kindergartens, preschools, daycare centers, kids learning programs and early childhood education websites."
+msgstr "Gigantic Preschool - это яркая, игривая и профессионально разработанная тема WordPress, созданная специально для детских садов, дошкольных учреждений, центров дневного ухода, программ обучения детей и сайтов, посвященных раннему детскому образованию."
+
+#. Theme Name of the theme
+#: style.css
+#, gp-priority: high
+msgid "Gigantic Preschool"
+msgstr "Gigantic Preschool"
+
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Pure White"
+msgstr "Чистый белый"
+
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Secondary Accent Text"
+msgstr "Вторичный акцентный текст"
+
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Secondary Accent"
+msgstr "Вторичный акцент"
+
+#: styles/dark.json
+msgctxt "Style variation name"
+msgid "Dark"
+msgstr "Тёмная"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Comments"
+msgstr "Комментарии"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr "Подвал"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr "Заголовок"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "XXXX Large"
+msgstr "XXXXБольшой"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "XXX Large"
+msgstr "XXX Большой"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "XX Large"
+msgstr "XXБольшой"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "X Large"
+msgstr "X Большой"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr "Большой"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr "Устройство"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr "Маленький"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "X Small"
+msgstr "X Маленький"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Sniglet"
+msgstr "Sniglet"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Rubik"
+msgstr "Rubik"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Poppins"
+msgstr "Poppins"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Inter"
+msgstr "Inter"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "XX Large"
+msgstr "XXБольшой"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "X Large"
+msgstr "X Большой"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Large"
+msgstr "Большой"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Medium"
+msgstr "Устройство"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Small"
+msgstr "Маленький"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "X Small"
+msgstr "X Маленький"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "XX Small"
+msgstr "XXМаленький"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Pure Black"
+msgstr "Чистый черный"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Inherit"
+msgstr "Наследовать"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Current Color"
+msgstr "Текущий цвет"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Transparent"
+msgstr "Прозрачность"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Foreground"
+msgstr "Передний план"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Neutral"
+msgstr "Нейтральный"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Outline"
+msgstr "Контур"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Light"
+msgstr "Светлая"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Background"
+msgstr "Фон"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Surface"
+msgstr "Поверхность"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Body"
+msgstr "Основная часть"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Highlight"
+msgstr "Выделить"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Heading"
+msgstr "Заголовок"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Hover"
+msgstr "Наведение"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Accent Text"
+msgstr "Акцентный текст"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr "Акцент"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Secondary"
+msgstr "Дополнительно"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr "Основной"
+
+#: theme.json styles/dark.json
+msgctxt "Gradient name"
+msgid "Primary"
+msgstr "Основной"
+
+#: theme.json styles/dark.json
+msgctxt "Duotone name"
+msgid "Light"
+msgstr "Светлая"
+
+#: theme.json styles/dark.json
+msgctxt "Duotone name"
+msgid "Secondary"
+msgstr "Дополнительно"
+
+#: theme.json styles/dark.json
+msgctxt "Duotone name"
+msgid "Primary"
+msgstr "Основной"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Full width"
+msgstr "Во всю ширину"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Blank"
+msgstr "Пустой"
+
+#: patterns/template-single.php
+msgctxt "Pattern title"
+msgid "Template Single"
+msgstr "Шаблон отдельного"
+
+#: patterns/template-search.php:45
+msgid "Sorry, but nothing matched your search terms. Try another search?"
+msgstr "Извините, но ничего не соответствует Вашим условиям поиска. Попробовать другой поиск?"
+
+#: patterns/template-search.php:27
+msgid "."
+msgstr "."
+
+#: patterns/template-search.php
+msgctxt "Pattern title"
+msgid "Template Search"
+msgstr "Шаблон поиска"
+
+#: patterns/template-page.php
+msgctxt "Pattern title"
+msgid "Template Page"
+msgstr "Шаблон страницы"
+
+#: patterns/template-index.php
+msgctxt "Pattern title"
+msgid "Template Index"
+msgstr "Шаблон Index"
+
+#: patterns/template-full-width.php
+msgctxt "Pattern title"
+msgid "Template Full Width"
+msgstr "Шаблон полной ширины"
+
+#: patterns/template-archive.php
+msgctxt "Pattern title"
+msgid "Template Archive"
+msgstr "Шаблон архива"
+
+#: patterns/template-404.php:19
+msgid "This page could not be found. Maybe try a search?"
+msgstr "Эта страница не найдена. Попробуйте поиск?"
+
+#: patterns/template-404.php
+msgctxt "Pattern title"
+msgid "Template 404"
+msgstr "Шаблон 404"
+
+#: patterns/primary-sidebar.php:48
+msgid "Social Links"
+msgstr "Ссылки соцсети"
+
+#: patterns/primary-sidebar.php:40
+msgid "Tags"
+msgstr "Метки"
+
+#: patterns/primary-sidebar.php:32
+msgid "Recent Posts"
+msgstr "Последние записи"
+
+#: patterns/primary-sidebar.php:24
+msgid "Categories"
+msgstr "Рубрики"
+
+#: patterns/primary-sidebar.php:16
+msgid "Archive"
+msgstr "Архив"
+
+#: patterns/primary-sidebar.php
+msgctxt "Pattern title"
+msgid "Primary Sidebar"
+msgstr "Основная боковая панель"
+
+#: patterns/preschool-services.php:86
+msgid "Play To Learn Environment"
+msgstr "Играйте, чтобы учиться Окружающая среда"
+
+#: patterns/preschool-services.php:70
+msgid "Quality And Qualified Staff"
+msgstr "Качество и квалифицированный персонал"
+
+#: patterns/preschool-services.php:54
+msgid "Best Safety And Security"
+msgstr "Наилучшая безопасность и защита"
+
+#: patterns/preschool-services.php:42 patterns/preschool-services.php:58
+#: patterns/preschool-services.php:74 patterns/preschool-services.php:90
+msgid "Itaque dis, turpis eleifend, cumque? Esse, rutrum! Sequi, distinctio convallis."
+msgstr "Itaque dis, turpis eleifend, cumque? Esse, rutrum! Sequi, distinctio convallis."
+
+#: patterns/preschool-services.php:38
+msgid "Home-like Environment"
+msgstr "Окружающая среда, похожая на главную"
+
+#: patterns/preschool-services.php:24
+msgid "More Features"
+msgstr "Больше функций"
+
+#: patterns/preschool-services.php:17
+msgid "Where Play Meets Learning"
+msgstr "Где игра встречается с обучением"
+
+#: patterns/preschool-services.php:13
+msgid "SCHOOL FEATURES"
+msgstr "ФУНКЦИИ ШКОЛЫ"
+
+#: patterns/preschool-services.php
+msgctxt "Pattern title"
+msgid "Preschool Services"
+msgstr "Услуги для дошкольников"
+
+#: patterns/preschool-latest-posts.php:24
+msgid "More Articles"
+msgstr "Больше статей"
+
+#: patterns/preschool-latest-posts.php:17
+msgid "Our News Insights"
+msgstr "Наши новости"
+
+#: patterns/preschool-latest-posts.php:13
+msgid "RECENT BLOGS"
+msgstr "НЕДАВНИЕ БЛОГИ"
+
+#: patterns/preschool-latest-posts.php
+msgctxt "Pattern title"
+msgid "Preschool Latest Posts"
+msgstr "Школа Последние записи"
+
+#: patterns/preschool-hero-banner.php:36
+msgid "Book A Visit"
+msgstr "Бронирование визита"
+
+#: patterns/preschool-hero-banner.php:30
+msgid "Assumenda convallis explicabo ipsa tortor congue etiam, minim! Amet inceptos dictum sapiente, qui, Minus. Esse quos fermentum harum quasi. Cupiditate habitant mollit hic earum fermentum."
+msgstr "Assumenda convallis explicabo ipsa tortor congue etiam, minim! Amet inceptos dictum sapiente, qui, Minus. Esse quos fermentum harum quasi. Cupiditate habitant mollit hic earum fermentum."
+
+#: patterns/preschool-hero-banner.php:26
+msgid "Where Little Minds Blossom"
+msgstr "Где расцветают маленькие умы"
+
+#: patterns/preschool-hero-banner.php:22
+msgid "LEARNING, LAUGHTER AND LOVE"
+msgstr "ОБУЧЕНИЕ, СМЕХ И ЛЮБОВЬ"
+
+#: patterns/preschool-hero-banner.php
+msgctxt "Pattern title"
+msgid "Preschool Hero Banner"
+msgstr "Баннер \"Тема дня\" для дошкольников"
+
+#: patterns/preschool-classes.php:125
+msgid "$630.00"
+msgstr "$630.00"
+
+#: patterns/preschool-classes.php:125
+msgid "$550.00"
+msgstr "$550.00"
+
+#: patterns/preschool-classes.php:110
+msgid "(Age: 4-5years)"
+msgstr "(Возраст: 4-5 лет)"
+
+#: patterns/preschool-classes.php:106
+msgid "Kindergarten Class"
+msgstr "Класс детского сада"
+
+#: patterns/preschool-classes.php:85
+msgid "$520.00"
+msgstr "$520.00"
+
+#: patterns/preschool-classes.php:85
+msgid "$480.00"
+msgstr "$480.00"
+
+#: patterns/preschool-classes.php:70
+msgid "(Age: 2-3 years)"
+msgstr "(Возраст: 2-3 года)"
+
+#: patterns/preschool-classes.php:66
+msgid "Preschool Programs"
+msgstr "Дошкольные программы"
+
+#: patterns/preschool-classes.php:51 patterns/preschool-classes.php:91
+#: patterns/preschool-classes.php:131
+msgid "ENROLL"
+msgstr "РЕГИСТРАЦИЯ"
+
+#: patterns/preschool-classes.php:45
+msgid "$380.00"
+msgstr "$380.00"
+
+#: patterns/preschool-classes.php:45
+msgid "$350.00"
+msgstr "350 долл"
+
+#: patterns/preschool-classes.php:41 patterns/preschool-classes.php:81
+#: patterns/preschool-classes.php:121
+msgid "CLASS FEES :"
+msgstr "СТОИМОСТЬ ЗАНЯТИЙ:"
+
+#: patterns/preschool-classes.php:34 patterns/preschool-classes.php:74
+#: patterns/preschool-classes.php:114
+msgid "Luctus cum vivamus mus nulla autem excepturi expedita eum eu nulla at."
+msgstr "Luctus cum vivamus mus nulla autem excepturi expedita eum EU nulla at."
+
+#: patterns/preschool-classes.php:30
+msgid "(Age: 1.5-3 years)"
+msgstr "(Возраст: 1,5-3 года)"
+
+#: patterns/preschool-classes.php:26
+msgid "Toddler Programs"
+msgstr "Программы для малышей"
+
+#: patterns/preschool-classes.php:15
+msgid "Providing Best Classes"
+msgstr "Предоставление лучших классов"
+
+#: patterns/preschool-classes.php:11
+msgid "OUR PROGRAMS"
+msgstr "НАШИ ПРОГРАММЫ"
+
+#: patterns/preschool-classes.php
+msgctxt "Pattern title"
+msgid "Preschool Classes"
+msgstr "Preschool Classes"
+
+#: patterns/preschool-about.php:73
+msgid "Join Now"
+msgstr "Присоединиться сейчас"
+
+#: patterns/preschool-about.php:67 patterns/preschool-hero-banner.php:42
+msgid "Learn More"
+msgstr "Подробнее"
+
+#: patterns/preschool-about.php:59
+msgid "Best Learning School for Kids"
+msgstr "Лучшая школа для детей"
+
+#: patterns/preschool-about.php:55
+msgid "Professional & Qualified Teachers"
+msgstr "Профессионалы и квалифицированные преподаватели"
+
+#: patterns/preschool-about.php:51
+msgid "Indoor/Outdoor Games for Little Kids"
+msgstr "Игры для маленьких детей в помещении и на открытом воздухе"
+
+#: patterns/preschool-about.php:47
+msgid "Supporting childs Personality"
+msgstr "Поддержка детской личности"
+
+#: patterns/preschool-about.php:41
+msgid "Veritatis ultrices adipiscing convallis amet cubilia, risus odio mauris, consequuntur aenean molestias, voluptate."
+msgstr "Veritatis ultrices adipiscing convallis amet cubilia, risus odio mauris, consequuntur aenean molestias, voluptate."
+
+#: patterns/preschool-about.php:37
+msgid "Learn To Play, Converse With Confidence!"
+msgstr "Научитесь играть, общайтесь с уверенностью!"
+
+#: patterns/preschool-about.php:33
+msgid "ABOUT US"
+msgstr "О НАС"
+
+#: patterns/preschool-about.php
+msgctxt "Pattern title"
+msgid "Preschool About"
+msgstr "О Preschool"
+
+#: patterns/home.php
+msgctxt "Pattern title"
+msgid "Home"
+msgstr "Главная"
+
+#: patterns/header.php:26
+msgid "Enroll Now"
+msgstr "Записаться сейчас"
+
+#: patterns/header.php
+msgctxt "Pattern title"
+msgid "Header"
+msgstr "Заголовок"
+
+#: patterns/footer.php:112
+msgid "All rights reserved. Theme Gigantic Preschool by Kortez Themes."
+msgstr "Все права защищены. Тема Gigantic Preschool от Kortez Themes."
+
+#: patterns/footer.php:108
+msgid "Copyright © 2026."
+msgstr "Copyright © 2026."
+
+#: patterns/footer.php:89
+msgid "Follow Us On:"
+msgstr "Ищите нас на:"
+
+#: patterns/footer.php:84
+msgid "Email : xyz@example.com"
+msgstr "Email: xyz@example.com"
+
+#: patterns/footer.php:80
+msgid "Phone : (316) 212-3456"
+msgstr "Телефон: (316) 212-3456"
+
+#: patterns/footer.php:76
+msgid "Jl. Niti Mandala Renon No.88, Denpasar, Bali – 80239"
+msgstr "Jl. Niti Mandala Renon No.88, Денпасар, Бали – 80239"
+
+#: patterns/footer.php:71
+msgid "Contact info"
+msgstr "Контактная информация"
+
+#: patterns/footer.php:64
+msgid "Contact us"
+msgstr "Свяжитесь с нами"
+
+#: patterns/footer.php:60
+msgid "Recent Blogs"
+msgstr "Последние блоги"
+
+#: patterns/footer.php:56
+msgid "Our Teachers"
+msgstr "Наши преподаватели"
+
+#: patterns/footer.php:52
+msgid "About us"
+msgstr "О нас"
+
+#: patterns/footer.php:47
+msgid "Utility"
+msgstr "Утилиты"
+
+#: patterns/footer.php:40
+msgid "Kids Online"
+msgstr "Kids Online"
+
+#: patterns/footer.php:36
+msgid "Languages"
+msgstr "Языки"
+
+#: patterns/footer.php:32
+msgid "Learning Care"
+msgstr "Learning Care"
+
+#: patterns/footer.php:28
+msgid "Outdoor Learning"
+msgstr "Обучение на свежем воздухе"
+
+#: patterns/footer.php:23
+msgid "Programs"
+msgstr "Программы"
+
+#: patterns/footer.php:17
+msgid "Nisl libero ullamcorper id ipsum viverra mauris non pellentesque placerat lorem lacinia sagittis non pretium aliquet, fames quo."
+msgstr "Nisl libero ullamcorper ID ipsum viverra mauris non pellentesque placerat lorem lacinia sagittis non pretium aliquet, fames quo."
+
+#: patterns/footer.php:13
+msgid "About Us"
+msgstr "О нас"
+
+#: patterns/footer.php
+msgctxt "Pattern title"
+msgid "Footer"
+msgstr "Подвал"
+
+#: inc/admin/info.php:137
+msgid "Buy Now"
+msgstr "Купить сразу"
+
+#: inc/admin/info.php:130
+msgid "Gigantic Pro offers more features and enhances your experience!"
+msgstr "Gigantic Pro предлагает больше функций и улучшает пользовательский опыт!"
+
+#: inc/admin/info.php:127
+msgid "Welcome to %s - "
+msgstr "Добро пожаловать в %s - "
+
+#: inc/admin/info.php:45
+msgid "Upgrade to Pro"
+msgstr "Обновиться до Pro"
+
+#: inc/admin/info.php:37
+msgid " Info"
+msgstr " Инфо"
+
+#: functions.php:179
+msgid "Secondary"
+msgstr "Дополнительно"
+
+#: functions.php:147 functions.php:154 functions.php:162 functions.php:170
+msgid "Box Shadow on Hover"
+msgstr "Тень блока при наведении"
+
+#: functions.php:119
+msgid "Box Shadow Larger"
+msgstr "Большая тень блока"
+
+#: functions.php:97 functions.php:140
+msgid "Box Shadow Large"
+msgstr "Большая тень блока"
+
+#: functions.php:90 functions.php:112 functions.php:133
+msgid "Box Shadow Medium"
+msgstr "Средняя тень блока"
+
+#: functions.php:75 functions.php:83 functions.php:105 functions.php:126
+msgid "Box Shadow"
+msgstr "Тень бокса"
+
+#. Author URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://kortezthemes.com"
+msgstr "https://kortezthemes.com"
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "kortezthemes"
+msgstr "kortezthemes"
+
+#. Theme URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://kortezthemes.com/gigantic-preschool/"
+msgstr "https://kortezthemes.com/gigantic-preschool/"

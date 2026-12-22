@@ -1,0 +1,186 @@
+********************************************************************************
+********************************************************************************
+Duplicator PACKAGE-LOG: 2026-12-21 19:30:47
+NOTICE: Do NOT post to public sites or forums 
+PACKAGE CREATION START
+********************************************************************************
+********************************************************************************
+VERSION:	5.3.0
+WORDPRESS:	7.2
+----------------------------------------
+OS:		WINNT (64-bit)
+WEB SERVER:	Apache
+PHP INFO:	8.1.9 | SAPI: apache2handler
+PHP TIME LIMIT: [7200] not allowed
+PHP MAX MEMORY: 1536M (1536M default)
+MEMORY STACK:	98MB
+SQL ENGINE:	MySQL 5.7.39
+----------------------------------------
+RUN TYPE:	Manual
+CLIENT KICKOFF: off (AUTO)
+AJAX URL:	http://wordpress.local/wp-admin/admin-ajax.php (AUTO)
+LOCKS:		Acquired: SQL, File
+WORKER TIME:	20s
+ARCHIVE ENGINE: DupArchive
+SQL BUILD MODE: PHPCHUNKING
+MAX BUILD TIME: 90 min
+MAX XFER TIME:  90 min
+
+
+********************************************************************************
+SCAN:
+********************************************************************************
+SCAN START:       2026-12-21 19:30:47
+
+SCAN COMPLETE:    2026-12-21 19:30:47
+TABLES:           total: 31 | filtered: 0 | create: 31
+DIRS:             2,522 | FILES: 13,121 | TOTAL: 15,643
+SIZE:             293.82MB
+UNREADABLE ITEMS: 0
+SCAN TIME:        24.172 sec.
+PACKAGE COMPONENTS:
+	Database,
+	Core,
+	Plugins,
+	Themes,
+	Media,
+	Other
+
+********************************************************************************
+DATABASE:
+********************************************************************************
+BUILD MODE:   PHPCHUNKING (query size limit - 131072)
+MYSQLTIMEOUT: 5000
+SQL CREATED: 32 files in Fantazia_46e0441980fc8d109712_20261221192914_dbdump
+SQL FILE SIZE: 2.79MB
+SQL FILE TIME: 2026-12-21 19:30:48
+SQL RUNTIME: 1.048 sec.
+MEMORY STACK: 98MB
+SQL DUMP COMPRESSED: schema.sql.gz
+SQL DUMP COMPRESSED SIZE: 3089
+SQL DUMP COMPRESSED: wp_Makeev_7795users-hdbaf8cfa467418cd.sql.gz
+SQL DUMP COMPRESSED SIZE: 277
+SQL DUMP COMPRESSED: wp_Makeev_7795usermeta-h9ada07fec31b8b1d.sql.gz
+SQL DUMP COMPRESSED SIZE: 1090
+SQL DUMP COMPRESSED: wp_Makeev_7795actionscheduler_actions-ha1205bae4072a83b.sql.gz
+SQL DUMP COMPRESSED SIZE: 1155
+SQL DUMP COMPRESSED: wp_Makeev_7795actionscheduler_claims-h2e4d2fd99eea7ed1.sql.gz
+SQL DUMP COMPRESSED SIZE: 111
+SQL DUMP COMPRESSED: wp_Makeev_7795actionscheduler_groups-h6a45e1d668fae04f.sql.gz
+SQL DUMP COMPRESSED SIZE: 202
+SQL DUMP COMPRESSED: wp_Makeev_7795actionscheduler_logs-hb964e5ab48ef8a35.sql.gz
+SQL DUMP COMPRESSED SIZE: 740
+SQL DUMP COMPRESSED: wp_Makeev_7795commentmeta-hd147b6c1af051a53.sql.gz
+SQL DUMP COMPRESSED SIZE: 100
+SQL DUMP COMPRESSED: wp_Makeev_7795comments-ha75741b90e236615.sql.gz
+SQL DUMP COMPRESSED SIZE: 466
+SQL DUMP COMPRESSED: wp_Makeev_7795duplicator_activity_logs-hf8b75c6ebcc19e6f.sql.gz
+SQL DUMP COMPRESSED SIZE: 1101
+SQL DUMP COMPRESSED: wp_Makeev_7795duplicator_backups-h8a821bf225618e60.sql.gz
+SQL DUMP COMPRESSED SIZE: 4338
+SQL DUMP COMPRESSED: wp_Makeev_7795duplicator_entities-h9750342daa0f16a1.sql.gz
+SQL DUMP COMPRESSED SIZE: 3039
+SQL DUMP COMPRESSED: wp_Makeev_7795frmt_form_entry-h4c72ccefe7e0e265.sql.gz
+SQL DUMP COMPRESSED SIZE: 264
+SQL DUMP COMPRESSED: wp_Makeev_7795frmt_form_entry_meta-h01a82c4d64d30246.sql.gz
+SQL DUMP COMPRESSED SIZE: 682
+SQL DUMP COMPRESSED: wp_Makeev_7795frmt_form_reports-he51b83bc981e3a8f.sql.gz
+SQL DUMP COMPRESSED SIZE: 519
+SQL DUMP COMPRESSED: wp_Makeev_7795frmt_form_views-he6f6042218056582.sql.gz
+SQL DUMP COMPRESSED SIZE: 208
+SQL DUMP COMPRESSED: wp_Makeev_7795links-h30ab82da6ac9392e.sql.gz
+SQL DUMP COMPRESSED SIZE: 94
+SQL DUMP COMPRESSED: wp_Makeev_7795nextend2_image_storage-h30709e50042cdc5f.sql.gz
+SQL DUMP COMPRESSED SIZE: 992
+SQL DUMP COMPRESSED: wp_Makeev_7795nextend2_section_storage-h0b7d8a6968e69398.sql.gz
+SQL DUMP COMPRESSED SIZE: 5197
+SQL DUMP COMPRESSED: wp_Makeev_7795nextend2_smartslider3_generators-hab467070366f4f8c.sql.gz
+SQL DUMP COMPRESSED SIZE: 121
+SQL DUMP COMPRESSED: wp_Makeev_7795nextend2_smartslider3_sliders-hbe55a2bec7269334.sql.gz
+SQL DUMP COMPRESSED SIZE: 4340
+SQL DUMP COMPRESSED: wp_Makeev_7795nextend2_smartslider3_sliders_xref-hed29133a9d22ba4a.sql.gz
+SQL DUMP COMPRESSED SIZE: 168
+SQL DUMP COMPRESSED: wp_Makeev_7795nextend2_smartslider3_slides-heae11256e977c27d.sql.gz
+SQL DUMP COMPRESSED SIZE: 3653
+SQL DUMP COMPRESSED: wp_Makeev_7795options-h64ab1f20607aadbc.sql.gz
+SQL DUMP COMPRESSED SIZE: 105413
+SQL DUMP COMPRESSED: wp_Makeev_7795postmeta-h1ed75d98e8dabaaa.sql.gz
+SQL DUMP COMPRESSED SIZE: 18443
+SQL DUMP COMPRESSED: wp_Makeev_7795posts-he5e8d75c9104d9e5.sql.gz
+SQL DUMP COMPRESSED SIZE: 117918
+SQL DUMP COMPRESSED: wp_Makeev_7795termmeta-h6e5ccfce0603a750.sql.gz
+SQL DUMP COMPRESSED SIZE: 97
+SQL DUMP COMPRESSED: wp_Makeev_7795terms-h635db4e9527303e7.sql.gz
+SQL DUMP COMPRESSED SIZE: 294
+SQL DUMP COMPRESSED: wp_Makeev_7795term_relationships-h6b5ab63a79b1a4a1.sql.gz
+SQL DUMP COMPRESSED SIZE: 190
+SQL DUMP COMPRESSED: wp_Makeev_7795term_taxonomy-h3dda483160acf414.sql.gz
+SQL DUMP COMPRESSED SIZE: 198
+SQL DUMP COMPRESSED: wp_Makeev_7795wpmailsmtp_debug_events-h5e131c0cef46584d.sql.gz
+SQL DUMP COMPRESSED SIZE: 845
+SQL DUMP COMPRESSED: wp_Makeev_7795wpmailsmtp_tasks_meta-hac26df0ccbf32bce.sql.gz
+SQL DUMP COMPRESSED SIZE: 110
+
+********************************************************************************
+ARCHIVE Type=DUP Mode=DupArchive
+********************************************************************************
+ARCHIVE DIR:  C:/OSPanel/domains/wordpress.local
+ARCHIVE FILE: Fantazia_46e0441980fc8d109712_20261221192914_archive.daf
+FILTERS: *OFF*
+DIRS:  not set
+EXTS:  not set
+FILES:  not set
+----------------------------------------
+COMPRESSING
+SIZE:	293.82MB
+STATS:	Dirs 2,522 | Files 13,121 | Total 15,643
+CREATE ARCHIVE STATE FOR DUP ARCHIVE
+Archive progress - Size: 0B/293.82MB (0%)
+COMPRESSED SIZE: 126.03MB
+ARCHIVE RUNTIME: 34.395 sec.
+MEMORY STACK: 102MB
+CREATE WARNINGS: No warnings.
+VALIDATION WARNINGS: No warnings.
+Archive progress - Size: 293.82MB/293.82MB (100%)
+
+********************************************************************************
+STORAGE:
+********************************************************************************
+DEFAULT LOCAL: По умолчанию, C:/OSPanel/domains/wordpress.local/wp-content/duplicator-backups
+
+********************************************************************************
+INTEGRITY CHECKS:
+********************************************************************************
+SQL FILE: 2.79MB
+INSTALLER FILE: 192.34KB
+ARCHIVE FILE: 126.03MB 
+ОЖИДАЕМОЕ КОЛИЧЕСТВО ФАЙЛОВ/КАТОЛОГ: 15,643
+ФАКТИЧЕСКОЕ КОЛИЧЕСТВО ФАЙЛОВ/КАТАЛОГОВ: 15,643
+
+********************************************************************************
+RECORD ID:[2]
+TOTAL PROCESS RUNTIME: 40.059 sec.
+PEAK PHP MEMORY USED: 100MB
+DONE PROCESSING => Fantazia 2026-12-21 19:31:27
+
+-----------------------------------------
+STORAGE PROCESSING THREAD INITIATED
+** DEFAULT LOCAL [Name: По умолчанию] [ID: 3] **
+SUCCESS: Backup is in default location: C:/OSPanel/domains/wordpress.local/wp-content/duplicator-backups
+STORAGE PROCESSING THREAD FINISHED
+-----------------------------------------
+-----------------------------------------
+STORAGE PROCESSING THREAD INITIATED
+STORAGE PROCESSING THREAD FINISHED
+-----------------------------------------
+STORAGE PROCESSING COMPLETED
+Attempting to purge old Backups at По умолчанию[ID: 3] type: Default Local
+Purge of old Backups at По умолчанию[ID: 3] storage completed. Num packages deleted 0
+
+********************************************************************************
+********************************************************************************
+Duplicator PACKAGE CREATION OR MANUAL STORAGE TRANSFER END: 2026-12-21 19:31:31
+NOTICE: Do NOT post to public sites or forums 
+********************************************************************************
+********************************************************************************
+
